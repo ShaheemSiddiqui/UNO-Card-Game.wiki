@@ -15,7 +15,7 @@ and audio style.
 
 
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/Nickname.JPG|alt=Nickname]]
-[[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/MainMenu.JPG|alt=Main Menu]]
+[[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/MainMenus.JPG|alt=Main Menu]]
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/MatchesHistory.JPG|alt=Match History]]
 
 
