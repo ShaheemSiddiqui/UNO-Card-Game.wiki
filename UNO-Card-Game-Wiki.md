@@ -21,6 +21,7 @@ and audio style.
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/Instruction5.JPG|alt=Instruction 5]]
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/Instruction6.JPG|alt=Instruction 6]]
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/Instruction7.JPG|alt=Instruction 7]]
+[[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/GamePlay.JPG|alt=GamePlay]]
 
 Show the basic screens of the game and how a player can get between each. (See
 the Notes at the end of this document.) For example, show the intro/splash screen,
