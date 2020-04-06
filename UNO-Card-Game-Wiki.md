@@ -1,8 +1,13 @@
 # 1. Team and Title Details
 Note who is in your team and the title of the game.
 # 2. Overview of the Gameplay.
+
+This game program is one of a shedding-type card game, known as UNO. It is originally played in real life since the 1900s. This game may seemed frayed or antiquated, however, this game is popular even to this day, whether by playing in real life or online virtual game. UNO card game mainly aims for the first player to finish the game by achieving 500 points, depending on the number of cards the other players have in hand, but this game also creates a relationship or bond between players, which justifies this team to choose this fun and friendly game. Therefore, our target platform is for both family and friends to enjoy and play UNO card game online for both fun and strong bonding experiences with one another. 
+UNO card game play should be basic and simple for players to understand the game flow, while for audio style should be classic, soothing and fun for players to enjoy their time during the game, preventing them from having headaches from the any heavy beats of the music in the game.
+
 A very short description of the story (a few sentences), target platform, visual style
 and audio style.
+
 # 3. Game screens and flow.
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/MainProgram.JPG|alt=Main Program]]
 
@@ -15,7 +20,7 @@ and audio style.
 
 
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/Nickname.JPG|alt=Nickname]]
-[[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/MainMenus.JPG|alt=Main Menu]]
+[[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/MainMenu.JPG|alt=Main Menu]]
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/MatchesHistory.JPG|alt=Match History]]
 
 
@@ -32,14 +37,46 @@ and audio style.
 Show the basic screens of the game and how a player can get between each. (See
 the Notes at the end of this document.) For example, show the intro/splash screen,
 main menu, options, in-game, high-score, closing credits, etc.
+
 # 4. User Interface
+
+Select player 1 -> rand program then start either clockwise or anti-clockwise
+
 For any of the screens you have noted, describe the details. Be particular about the
 in-game interaction the player does. Note visual changes and sounds that would be
 played.
 # 5. Gameplay
+
+* In this online UNO card game, each player will receive seven cards, the top card of the draw pile will be on play in the middle of the screen as the start of the game. 
+
+* There are different types of cards that can be on play as a start game (1st card of discard pile): 
+1. Skip card : Player 2 starts to play according to the color
+2. Reverse card : Player 4 starts to play according to the color
+3. Wild card : Player 1 picks a color and starts to play according to the color the player chose
+4. Rest of the cards with just numbers and color : Player 1 starts and have to match either by number, color, symbol/action cards (Skip, reverse, draw 4 and draw 2 cards)
+5. Draw '4' or draw '2' card : The card will be shuffled with the draw pile, as draw '4' and draw '2' cards are not allowed to be on play yet. Then the top card of the draw pile (any cards from points 1 to 4) will be placed as the start of the play.
+
+* The process of the game will start in clockwise, unless a reverse card is played, it will reversed the game and turned into anti-clockwise and vice versa.
+ 
+* Any player can draw a card if refuse to or don’t have any cards that matches the card on play:
+1. if the card the player draws is a match, they can either play it or let the next player play.
+2. If the card doesn’t match, the player will continue to draw cards from draw pile until the player gets the match
+
+* Players can only play one card at a time and not more than one (Example: Card with a number '4' of two different colors on play)
+
+* Player who has one card left should shout “UNO!” by pressing the key 'U' immediately, or else penalty will be given to the player by drawing two more cards
+
+
 Describe the mechanics or rules of the game. For example, what is the result of a
 player move, what is a legal move, and so on. Think about what events occur
 during game play, and what would be needed (such as rules, images or sounds).
+
 # 6. Assets:
-List what assets are needed. This includes images and sounds. There is no need
-for actual images, just a clear list of what is needed.
+
+List of assets in online UNO game needed: 
+1. Basic fun background
+2. Cards (Cover, different numbers with different colors, Skip action card with different colors, Reverse action card with different colors, wildcard of four different colors, draw '2' with different colors and draw '4' of four different colors)
+3. Objects (Example: draw pile)
+4. AI bots (Substitutes as player)
+5. Background music (Classic, soothing and fun vibe or soft beats)
+6. Basic special effects (card turns or present on screen)
