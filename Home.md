@@ -4,7 +4,7 @@ Note who is in your team and the title of the game.
 A very short description of the story (a few sentences), target platform, visual style
 and audio style.
 # 3. Game screens and flow.
-[[Game Screens & Flow/Loading.jpg]]
+[[UNO-Card-Game/Game Screens & Flow/Loading.JPG]]
 Show the basic screens of the game and how a player can get between each. (See
 the Notes at the end of this document.) For example, show the intro/splash screen,
 main menu, options, in-game, high-score, closing credits, etc.
