@@ -1,5 +1,10 @@
 # 1. Team and Title Details
-Note who is in your team and the title of the game.
+Team Members:
+* Shaheem Siddiqui
+* Cheryl Chia Siaw Yu
+
+We are working on the game called "UNO" Card Game.
+
 # 2. Overview of the Gameplay.
 
 This game program is one of a shedding-type card game, known as UNO. It is originally played in real life since the 1900s. This game may seemed frayed or antiquated, however, this game is popular even to this day, whether by playing in real life or online virtual game. UNO card game mainly aims for the first player to finish the game by achieving 500 points, depending on the number of cards the other players have in hand, but this game also creates a relationship or bond between players, which justifies this team to choose this fun and friendly game. Therefore, our target platform is for both family and friends to enjoy and play UNO card game online for both fun and strong bonding experiences with one another. 
