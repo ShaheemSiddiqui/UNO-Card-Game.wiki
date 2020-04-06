@@ -1,7 +1,7 @@
 # 1. Team and Title Details
 Team Members:
-* Shaheem Siddiqui
-* Cheryl Chia Siaw Yu
+* Shaheem Siddiqui (100072122)
+* Cheryl Chia Siaw Yu (100079424)
 
 We are working on the game called "UNO" Card Game.
 
