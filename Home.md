@@ -1,4 +1,4 @@
-**# 1. Team and Title Details**
+# 1. Team and Title Details
 Note who is in your team and the title of the game.
 # 2. Overview of the Game-play.
 A very short description of the story (a few sentences), target platform, visual style
