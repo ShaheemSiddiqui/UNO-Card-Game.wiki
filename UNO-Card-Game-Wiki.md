@@ -13,31 +13,34 @@ UNO card game play should be basic and simple for players to understand the game
 This Diagram Summarizes the basic flow of the user interface in our game from start to end of the program. 
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/MainProgram.JPG|alt=Main Program]]
 
-Loading Screen
+**Loading Screen**
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/Loading.JPG|alt=Loading Screen]]
 
-Loading Match History Screen
+**Loading Match History Screen**
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/LoadingMatchHistory.JPG|alt=Loading Match History]]
 
-Searching for Games Screen
+**Searching for Games Screen**
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/SearchingForGames.JPG|alt=Searching for Games]]
 
-Creating Offline Game Screen
+**Creating Offline Game Screen**
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/CreatingOfflineGame.JPG|alt=Creating Offline Game]]
 
-Closing Game Screen
+**Closing Game Screen**
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/Closing.JPG|alt=Closing Screen]]
 
-Main Menu Screen
+**Main Menu Screen**
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/MainMenus.JPG|alt=Main Menu]]
 
-Nickname Adding/Changing Screen 
+**Nickname Adding/Changing Screen **
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/Nickname.JPG|alt=Nickname]]
 
-Match History Screen
+**Match History Screen**
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/MatchesHistory.JPG|alt=Match History]]
 
-Instructions Screens
+**Gameplay Screen**
+[[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/GamePlay.JPG|alt=GamePlay]]
+
+**Instructions Screens**
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/Instruction1.JPG|alt=Instruction 1]]
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/Instruction2.JPG|alt=Instruction 2]]
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/Instruction3.JPG|alt=Instruction 3]]
@@ -45,9 +48,6 @@ Instructions Screens
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/Instruction5.JPG|alt=Instruction 5]]
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/Instruction6.JPG|alt=Instruction 6]]
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/Instruction7.JPG|alt=Instruction 7]]
-
-Gameplay Screen
-[[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/GamePlay.JPG|alt=GamePlay]]
 
 # 4. User Interface
 
