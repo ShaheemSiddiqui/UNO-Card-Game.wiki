@@ -66,7 +66,7 @@ played.
 3. Wild card : Player 1 picks a color and starts to play according to the color the player chose
 4. Rest of the cards with just numbers and color : Player 1 starts and have to match either by number, color, symbol/action cards (Skip, reverse, draw 4 and draw 2 cards)
 5. Draw '4' or draw '2' card : The card will be shuffled with the draw pile, as draw '4' and draw '2' cards are not allowed to be on play yet. Then the top card of the draw pile (any cards from points 1 to 4) will be placed as the start of the play.
-
+![Rule1](https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Rules%20and%20Outcomes/rule1.jpg)
 * The process of the game will start in clockwise, unless a reverse card is played, it will reversed the game and turned into anti-clockwise and vice versa.
  
 * Any player can draw a card if refuse to or don’t have any cards that matches the card on play:
