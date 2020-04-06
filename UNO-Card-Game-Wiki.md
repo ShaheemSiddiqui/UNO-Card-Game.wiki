@@ -6,30 +6,38 @@ Team Members:
 We are working on the game called "UNO" Card Game.
 
 # 2. Overview of the Gameplay.
-
 This game program is one of a shedding-type card game, known as UNO. It is originally played in real life since the 1900s. This game may seemed frayed or antiquated, however, this game is popular even to this day, whether by playing in real life or online virtual game. UNO card game mainly aims for the first player to finish the game by achieving 500 points, depending on the number of cards the other players have in hand, but this game also creates a relationship or bond between players, which justifies this team to choose this fun and friendly game. Therefore, our target platform is for both family and friends to enjoy and play UNO card game online for both fun and strong bonding experiences with one another. 
 UNO card game play should be basic and simple for players to understand the game flow, while for audio style should be classic, soothing and fun for players to enjoy their time during the game, preventing them from having headaches from the any heavy beats of the music in the game.
 
-A very short description of the story (a few sentences), target platform, visual style
-and audio style.
-
 # 3. Game screens and flow.
+This Diagram Summarizes the basic flow of the user interface in our game from start to end of the program. 
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/MainProgram.JPG|alt=Main Program]]
 
+Loading Screen
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/Loading.JPG|alt=Loading Screen]]
+
+Loading Match History Screen
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/LoadingMatchHistory.JPG|alt=Loading Match History]]
+
+Searching for Games Screen
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/SearchingForGames.JPG|alt=Searching for Games]]
+
+Creating Offline Game Screen
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/CreatingOfflineGame.JPG|alt=Creating Offline Game]]
+
+Closing Game Screen
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/Closing.JPG|alt=Closing Screen]]
 
-
-
-[[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/Nickname.JPG|alt=Nickname]]
+Main Menu Screen
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/MainMenus.JPG|alt=Main Menu]]
+
+Nickname Adding/Changing Screen 
+[[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/Nickname.JPG|alt=Nickname]]
+
+Match History Screen
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/MatchesHistory.JPG|alt=Match History]]
 
-
-
+Instructions Screens
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/Instruction1.JPG|alt=Instruction 1]]
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/Instruction2.JPG|alt=Instruction 2]]
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/Instruction3.JPG|alt=Instruction 3]]
@@ -37,11 +45,9 @@ and audio style.
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/Instruction5.JPG|alt=Instruction 5]]
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/Instruction6.JPG|alt=Instruction 6]]
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/Instruction7.JPG|alt=Instruction 7]]
-[[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/GamePlay.JPG|alt=GamePlay]]
 
-Show the basic screens of the game and how a player can get between each. (See
-the Notes at the end of this document.) For example, show the intro/splash screen,
-main menu, options, in-game, high-score, closing credits, etc.
+Gameplay Screen
+[[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/GamePlay.JPG|alt=GamePlay]]
 
 # 4. User Interface
 
