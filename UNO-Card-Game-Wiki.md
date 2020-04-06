@@ -10,6 +10,7 @@ and audio style.
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/LoadingMatchHistory.JPG|alt=Loading Match History]]
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/SearchingForGames.JPG|alt=Searching for Games]]
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/CreatingOfflineGame.JPG|alt=Creating Offline Game]]
+[[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/Closing.JPG|alt=Closing Screen]]
 
 
 
