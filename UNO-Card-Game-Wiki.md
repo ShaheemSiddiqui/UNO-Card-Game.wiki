@@ -4,9 +4,12 @@ Note who is in your team and the title of the game.
 A very short description of the story (a few sentences), target platform, visual style
 and audio style.
 # 3. Game screens and flow.
-[[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/Loading.JPG|alt=Loading Screen]]
+
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/Nickname.JPG|alt=Nickname]]
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/MainMenu.JPG|alt=Main Menu]]
+[[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/Loading.JPG|alt=Loading Screen]]
+[[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/SearchingForGames.JPG|alt=Searching for Games]]
+[[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/CreatingOfflineGame.JPG|alt=Creating Offline Game]]
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/MainProgram.JPG|alt=Main Program]]
 Show the basic screens of the game and how a player can get between each. (See
 the Notes at the end of this document.) For example, show the intro/splash screen,
