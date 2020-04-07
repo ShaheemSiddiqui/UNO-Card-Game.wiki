@@ -10,7 +10,7 @@ This game program is one of a shedding-type card game, known as UNO. It is origi
 UNO card game play should be basic and simple for players to understand the game flow, while for audio style should be classic, soothing and fun for players to enjoy their time during the game, preventing them from having headaches from the any heavy beats of the music in the game.
 
 # 3. Game screens and flow.
-This Diagram Summarizes the basic flow of the user interface in our game from start to end of the program.
+This diagram summarizes the basic flow of the user interface in our game from start to end of the program.
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/MainProgram.JPG|alt=Main Program]]
 As seen in the figure above, The main menu links all the screens together. Once the game is started for the first time the user is prompted to enter a nickname which will be used as a display name in online games. Then the user is taken to the main menu. In the main the user can choose to play online, play with computer, view game rules, view match history, change their nickname or close the game. Once the user clicks on one of these options they are taken to the respective screen. The loading screens are used for switching between the game screens because the game has to load game files. Following are some of the screens mentioned above:
 
@@ -62,7 +62,7 @@ As seen in the figure above, The main menu links all the screens together. Once 
 
 # 5. Gameplay
 
-* In this online UNO card game, each player will receive seven cards and then a player at random will be chosen to be the first player. This player will then decided the direction of the game. The process can be seen in the following diagram:
+* In this online UNO card game, each player will receive seven cards and then a player at random will be chosen to be the first player. This player will then decide the direction of the game. The process can be seen in the following diagram:
 
 ![Rule1](https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Rules%20and%20Outcomes/Rules1.jpg)
 
