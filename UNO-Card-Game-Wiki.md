@@ -68,7 +68,7 @@ played.
 5. Draw '4' or draw '2' card : The card will be shuffled with the draw pile, as draw '4' and draw '2' cards are not allowed to be on play yet. Then the top card of the draw pile (any cards from points 1 to 4) will be placed as the start of the play.
 Rules as shown in the image below:
 
-![Rule1](https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Rules%20and%20Outcomes/rule1.jpg)
+![Rule2](https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Rules%20and%20Outcomes/Rules2.jpg)
 
 * The process of the game will start in clockwise, unless a reverse card is played, it will reversed the game and turned into anti-clockwise and vice versa.
  
@@ -76,13 +76,13 @@ Rules as shown in the image below:
 1. if the card the player draws is a match, they can either play it or let the next player play.
 2. If the card doesn’t match, the player will continue to draw cards from draw pile until the player gets the match
 
-![Rule2](https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Rules%20and%20Outcomes/rule2.jpg)
+![Rule3](https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Rules%20and%20Outcomes/Rules3.jpg)
 
 * Players can only play one card at a time and not more than one (Example: Card with a number '4' of two different colors on play)
 
 * Player who has one card left should shout “UNO!” by pressing the key 'U' immediately, or else penalty will be given to the player by drawing two more cards. This can be shown in the image below.
 
-![Rule3](https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Rules%20and%20Outcomes/rule3.jpg)
+![Rule4](https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Rules%20and%20Outcomes/Rules4.jpg)
 
 # 6. Assets:
 
