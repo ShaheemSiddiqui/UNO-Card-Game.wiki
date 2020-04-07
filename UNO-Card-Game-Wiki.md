@@ -62,11 +62,11 @@ As seen in the figure above, The main menu links all the screens together. Once 
 
 # 5. Gameplay
 
-* In this online UNO card game, each player will receive seven cards, the top card of the draw pile will be on play in the middle of the screen as the start of the game. The process can be seen in the following diagram:
+* In this online UNO card game, each player will receive seven cards and then a player at random will be chosen to be the first player. This player will then decided the direction of the game. The process can be seen in the following diagram:
 
 ![Rule1](https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Rules%20and%20Outcomes/Rules1.jpg)
 
-* There are different types of cards that can be on play as a start game (1st card of discard pile): 
+* The top card of the draw pile will be played on the middle of the screen to start the game.There are different types of cards that can be on play as a start game (1st card of discard pile): 
 1. Skip card : Player 2 starts to play according to the color
 2. Reverse card : Player 4 starts to play according to the color
 3. Wild card : Player 1 picks a color and starts to play according to the color the player chose
