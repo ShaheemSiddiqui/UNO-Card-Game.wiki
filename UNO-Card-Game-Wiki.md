@@ -66,7 +66,7 @@ As seen in the figure above, The main menu links all the screens together. Once 
 
 ![Rule1](https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Rules%20and%20Outcomes/Rules1.jpg)
 
-* The top card of the draw pile will be played on the middle of the screen to start the game.There are different types of cards that can be on play as a start game (1st card of discard pile): 
+* The top card of the draw pile will be played on the middle of the screen to start the game. There are different types of cards that can be on play as a start game (1st card of discard pile): 
 1. Skip card : Player 2 starts to play according to the color
 2. Reverse card : Player 4 starts to play according to the color
 3. Wild card : Player 1 picks a color and starts to play according to the color the player chose
