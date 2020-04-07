@@ -31,7 +31,7 @@ This Diagram Summarizes the basic flow of the user interface in our game from st
 **Main Menu Screen**
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/MainMenus.JPG|alt=Main Menu]]
 
-**Nickname Adding/Changing Screen **
+**Nickname Adding or Changing Screen**
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/Nickname.JPG|alt=Nickname]]
 
 **Match History Screen**
