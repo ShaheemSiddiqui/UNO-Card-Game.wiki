@@ -10,8 +10,9 @@ This game program is one of a shedding-type card game, known as UNO. It is origi
 UNO card game play should be basic and simple for players to understand the game flow, while for audio style should be classic, soothing and fun for players to enjoy their time during the game, preventing them from having headaches from the any heavy beats of the music in the game.
 
 # 3. Game screens and flow.
-This Diagram Summarizes the basic flow of the user interface in our game from start to end of the program. 
+This Diagram Summarizes the basic flow of the user interface in our game from start to end of the program.
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/MainProgram.JPG|alt=Main Program]]
+As seen in the figure above, The main menu links all the screens together. Once the game is started for the first time the user is prompted to enter a nickname which will be used as a display name in online games. Then the user is taken to the main menu. In the main the user can choose to play online, play with computer, view game rules, view match history, change their nickname or mute the music. Once the user clicks on one of these options they are taken to the respective screen. The loading screens are used in between the main game screens while the game is loading moving from one screen to another. Following are some of the screens mentioned above:
 
 **Loading Screen**
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/Loading.JPG|alt=Loading Screen]]
@@ -50,12 +51,9 @@ This Diagram Summarizes the basic flow of the user interface in our game from st
 [[https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Game-Screen-and-Flow/Instruction7.JPG|alt=Instruction 7]]
 
 # 4. User Interface
+* All the **loading screens** are displayed while the player waits for the game to load. The theme music continues to play on this screen. Loading screens include Loading Screen, Loading Match History Screen, Searching for Games Screen, Creating Offline Game Screen and Closing screen
 
-Select player 1 -> rand program then start either clockwise or anti-clockwise
 
-For any of the screens you have noted, describe the details. Be particular about the
-in-game interaction the player does. Note visual changes and sounds that would be
-played.
 # 5. Gameplay
 
 * In this online UNO card game, each player will receive seven cards, the top card of the draw pile will be on play in the middle of the screen as the start of the game. 
