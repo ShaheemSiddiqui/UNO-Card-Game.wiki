@@ -90,7 +90,7 @@ Rules as shown in the image below:
 
 ![Rule4](https://github.com/ShaheemSiddiqui/UNO-Card-Game/blob/master/Rules%20and%20Outcomes/Rules4.jpg)
 
-*The first player to run out of cards wins the game.
+* The first player to run out of cards wins the game.
 
 # 6. Assets:
 
